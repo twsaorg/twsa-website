@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>لوحة إدارة الموقع | منظمة معاً ننقذ وطن</title>
+<title>لوحة إدارة الموقع | مبادرة معاً ننقذ وطن</title>
 <style>
 :root{--ink:#171717;--gold:#b89445;--paper:#f5f3ee;--white:#fff;--muted:#777;--line:#e7e1d5}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif}
@@ -26,7 +26,7 @@ footer{text-align:center;padding:20px;color:#777;font-size:12px}
 </style>
 </head>
 <body>
-<header><div><h1>لوحة إدارة الموقع</h1><p>منظمة معاً ننقذ وطن | Together We Save a Nation Organization</p></div><span class="pill">نسخة تجريبية محلية</span></header>
+<header><div><h1>لوحة إدارة الموقع</h1><p>مبادرة معاً ننقذ وطن | Together We Save a Nation Initiative</p></div><span class="pill">نسخة تجريبية محلية</span></header>
 <div class="wrap">
 <nav aria-label="أقسام لوحة الإدارة">
 <button class="active" data-target="overview">نظرة عامة</button>
@@ -49,7 +49,7 @@ footer{text-align:center;padding:20px;color:#777;font-size:12px}
 <section id="homepage" class="section"><div class="panel"><h3>المحتوى التعريفي للصفحة الرئيسية</h3><label>العنوان الرئيسي</label><input id="homeTitle" value="نعمل مع المجتمعات من أجل التعافي والتنمية المستدامة"><label>النص التعريفي</label><textarea id="homeText">نعبّئ الموارد والخبرات الوطنية، ونعزز الشراكات المحلية والدولية، وندعم المجتمعات في استعادة قدراتها وبناء فرص مستدامة.</textarea><div class="actions"><button class="btn gold" onclick="document.getElementById('homeStatus').textContent='تم إعداد معاينة محلية للمحتوى؛ لم يُنشر على الموقع.'">معاينة التغييرات</button></div><div class="status" id="homeStatus"></div></div></section>
 <section id="partners" class="section"><div class="panel"><h3>طلبات الشراكة والتواصل</h3><p style="line-height:1.9;color:#666">عند ربط الموقع بخادم وقاعدة بيانات، يمكن عرض طلبات الشراكة والتطوع الواردة، وتحديد مسؤول المتابعة وحالة كل طلب.</p><table><tr><th>الحقل المقترح</th><th>الغرض</th></tr><tr><td>اسم الجهة / الشخص</td><td>تحديد مقدم الطلب</td></tr><tr><td>نوع الطلب</td><td>شراكة، تطوع، استفسار</td></tr><tr><td>تاريخ الاستلام</td><td>تنظيم المتابعة</td></tr><tr><td>حالة المعالجة</td><td>جديد، قيد المتابعة، مكتمل</td></tr></table></div></section>
 </main></div>
-<footer>© منظمة معاً ننقذ وطن — لوحة تجريبية غير متصلة بخادم</footer>
+<footer>© مبادرة معاً ننقذ وطن — لوحة تجريبية غير متصلة بخادم</footer>
 <script>
 document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.section').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById(b.dataset.target).classList.add('active')}));
 function previewItem(type){let msg='تم تجهيز معاينة محلية. لم يتم حفظ البيانات أو نشرها.';if(type==='news'){msg='العنوان: '+(document.getElementById('newsAr').value||'غير محدد')+' — '+msg;document.getElementById('newsStatus').textContent=msg}else if(type==='project'){msg='البرنامج: '+(document.getElementById('projectName').value||'غير محدد')+' — '+msg;document.getElementById('projectStatusMsg').textContent=msg}else{msg='التقرير: '+(document.getElementById('reportTitle').value||'غير محدد')+' — '+msg;document.getElementById('reportStatus').textContent=msg}}
