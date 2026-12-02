@@ -1,2 +1,2 @@
 # twsa-website
-Official website of Together We Save a Nation Organization
+Official website of Together We Save a Nation Initiative 
